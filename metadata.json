@@ -1,0 +1,6 @@
+{
+  "name": "HS CARS - Used Car Dealer",
+  "description": "Premium used car dealership in Jagdalpur, Chhattisgarh. Quality verified pre-owned cars, transparent pricing, 5.0 Google rating, located on Dalpat Sagar Road in front of Rotary Club.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
